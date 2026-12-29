@@ -1,0 +1,33 @@
+{
+  "postgres": 180004,
+  "payments_compared": 508,
+  "source_rows": 1000020,
+  "before": {
+    "ms": [
+      61.05,
+      76.942,
+      63.246,
+      58.889,
+      57.292,
+      58.566,
+      56.612
+    ],
+    "median_ms": 58.889,
+    "shared_blocks": 9144
+  },
+  "after": {
+    "ms": [
+      1.761,
+      1.803,
+      1.763,
+      1.73,
+      1.856,
+      1.739,
+      1.714
+    ],
+    "median_ms": 1.761,
+    "shared_blocks": 15
+  },
+  "speedup": 33.4,
+  "index_bytes": 58810368
+}
